@@ -5,4 +5,6 @@
 
 ## Suggestions
 - move all API request into mobx actions
+- Move DB calls to one file/Class/Abstract Class
+- Reduce localstorage usage (storing just userID) - Franek's idea
 
