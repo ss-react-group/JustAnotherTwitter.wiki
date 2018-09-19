@@ -4,9 +4,9 @@
 1. Implement one common layout for the Home and User page
 
 ## Suggestions
-- move all API request into mobx actions
+- Move all API request into mobx actions
 - Move DB calls to one file/Class/Abstract Class
 - Reduce localstorage usage (storing just userID) - Franek's idea
-- improve way of Handling errors
+- Improve way of Handling errors
 
 
