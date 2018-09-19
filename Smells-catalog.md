@@ -4,6 +4,7 @@
 3. Lower amount of the components. For example Navigation component has MainNavigation and SideNavigation at the moment [Michal]
 4. Implement one common layout for the Home and User page [Michal]
 5. Empty files, wrong names, includes(React, mobx, ts files, scss) [Daria]
+6. Async/await [Daria]
 
 ## Suggestions
 - Move all API request into mobx actions
