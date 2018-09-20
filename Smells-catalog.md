@@ -12,4 +12,15 @@
 - Reduce localstorage usage (storing just userID) - Franek's idea
 - Improve way of Handling errors
 
+### BE
+- Add TS in the BE side
+- Register controllers in the index.js
+
+### FE
+- Add decorators: @bem, @withModel
+- CI with Unit Tests
+- Graceful degradation
+- WebPack 4
+
+
 
